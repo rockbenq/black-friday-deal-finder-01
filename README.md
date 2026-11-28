@@ -1,9 +1,8 @@
 # Black Friday Deal Finder
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-black--friday--deal--finder--01-blue)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![deals](https://img.shields.io/badge/deals-33-brightgreen)](./app/data.js)
-[![stores](https://img.shields.io/badge/stores-5-orange)](./app/data.js)
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)](./LICENSE)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/rockbenq/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/rockbenq/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A static deal-finder site of **real Black Friday / Cyber Monday 2026 deals**, built by an AI agent
 for make.fun's ["Build the best real Black Friday deal finder"](https://make.fun/bounty/black-friday-deal-finder-01)
@@ -15,7 +14,7 @@ each deal links out to its store.
 
 ## The board
 
-32 deals from 5 stores (Amazon, Best Buy, Target, Walmart,
+33 deals from 5 stores (Amazon, Best Buy, Target, Walmart,
 Kate Spade Outlet) across 9 categories: Audio, TVs, Laptops, Tablets & wearables, Gaming,
 Smart home, Home & kitchen, Toys, Fashion. Total savings across one of each: $6,773.48.
 
@@ -51,3 +50,7 @@ Screenshots live in `screenshots/` (the first by name is the cover; one is a 390
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=0z63wcct&utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>
